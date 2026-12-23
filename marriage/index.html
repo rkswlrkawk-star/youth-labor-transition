@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>연령별 혼인상태 35년</title>
+<meta name="claude:search" content="1990년부터 2025년까지 인구총조사 8개 시점의 연령별 혼인상태를 분석한 데이터 보고서. 남녀 100명씩을 사람 모양으로 그려 연령과 연도를 바꿔 볼 수 있고, 미혼율 표, 출생연도별 비교, 연령별 혼인율, 사별과 이혼 구성, 시사점이 있다. 짙은 자주색 머리글과 흰 바탕을 쓴다. Marital status by age, Korea census time series.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#181416);--ink:light-dark(#221a1e,#f3eef0);--mute:light-dark(#66595f,#b5a8ae);--line:light-dark(#e4dce0,#3a3035);--soft:light-dark(#f7f1f3,#211b1e);--field:light-dark(#5a1a35,#43142a);--a:light-dark(#007a99,#2f9db3);--b:light-dark(#e4572e,#e8663f);--c1:light-dark(#257de0,#338ced);--c2:light-dark(#f47230,#e76624);--c3:light-dark(#00b894,#00a888);--c4:light-dark(#f2a600,#d28e05);--c5:light-dark(#ee7fac,#e24d8b);--gray:light-dark(#c2b8bc,#71666b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+.in{max-width:1160px;margin:auto}.sec{padding:clamp(48px,6.5vw,88px) max(5vw,16px)}.sec+.sec:not(.soft){border-top:1px solid var(--line)}.soft{background:var(--soft)}
+.rail{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px 64px}@media(max-width:900px){.rail{grid-template-columns:minmax(0,1fr)}}
+h1,h2,h3{margin:0;line-height:1.3;letter-spacing:-.02em;text-wrap:balance}h2{font-size:clamp(24px,2.5vw,30px);font-weight:700}h3{font-size:17px;font-weight:650}
+p{margin:14px 0 0;max-width:42em}.n{font-size:14px;line-height:1.6;color:var(--mute)}a{color:inherit;text-underline-offset:3px}b,strong{font-weight:700}
+details{margin-top:18px;font-size:15px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;font-weight:600;color:var(--a);list-style:none}summary::-webkit-details-marker{display:none}summary::before{content:"+";font-size:20px;width:14px}details[open]>summary::before{content:"−"}details p:first-of-type{margin-top:2px}
+.scroll{overflow-x:auto}:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+svg{display:block;width:100%;overflow:visible}svg text{font-size:13px;fill:var(--mute)}svg text.v{fill:var(--ink);font-weight:700}
+.lg{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;margin:0 0 12px}.lg i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid var(--line);text-align:right;padding:14px 10px}th{font-weight:500;font-size:14px;color:var(--mute)}th:first-child,td:first-child{text-align:left;padding-left:0}tbody th{font-size:16px;font-weight:650;color:var(--ink);white-space:nowrap}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.5;padding:8px 11px;border-radius:4px;display:none;white-space:nowrap}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.seg{display:flex;flex-wrap:wrap;gap:6px}.seg button{font-family:inherit;font-weight:600;font-size:15px;min-height:44px;padding:0 13px;border:1px solid var(--gray);border-radius:4px;background:none;color:inherit;cursor:pointer}.seg button:hover{border-color:currentColor}.seg [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cap{margin-bottom:12px}.hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 20px;margin-bottom:14px}
+</style></head><body>
+
+<style>
+#top{background:var(--field);color:#fff;padding:clamp(36px,5vw,60px) max(5vw,16px) clamp(32px,4vw,48px)}#top .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:36px 56px;align-items:center}
+h1{font-size:clamp(32px,3.6vw,45px);line-height:1.2;font-weight:750;letter-spacing:-.035em}#top p{color:#ecd9e0;font-size:17px;max-width:28em}#top .n{font-size:14px;color:#d3b3bf}
+#top .seg button{border-color:#ffffff59}#top .seg [aria-pressed=true]{background:#fff;color:#5a1a35;border-color:#fff}#top :focus-visible{outline-color:#ffc2a8}
+#duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:20px}#duo h2{font-size:17px;font-weight:600;color:#fff}#duo b{font-size:clamp(38px,4.6vw,56px);line-height:1.1;letter-spacing:-.03em;color:#ffc2a8;font-variant-numeric:tabular-nums}
+.pp{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px 3px;margin-top:10px}.pp svg{fill:#fff;opacity:.2;transition:opacity .25s;height:26px}.pp .on{opacity:1}
+#yr{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;font-weight:600;margin-top:14px}#yr input{width:100%;height:44px;margin:0;accent-color:#ffc2a8}#yo{font-size:22px;min-width:2.4em;text-align:right}
+@media(max-width:900px){#top .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){#duo{gap:18px}.pp svg{height:21px}#top .seg button{padding:0 9px;font-size:14px}}
+</style>
+<header id="top"><div class="in"><div>
+<h1>30대 초반 남자 열에 일곱, 여자 절반 이상이 미혼이다</h1>
+<p>1990년 30~34세의 미혼 비율은 남자 13.9%, 여자 5.3%였다. 2025년에는 73.0%와 56.5%가 됐다. 인구총조사 8개 시점으로 35년의 변화를 따라갔다.</p>
+<p class="n">국가데이터처(옛 통계청) 인구총조사를 재구성한 개인 분석이며, 공식 견해가 아니다.</p>
+</div><div>
+<div class="seg" id="ag" role="group" aria-label="연령"></div>
+<div id="duo" aria-live="polite"><div><h2>남자 100명 중 미혼</h2><b id="nm"></b><div class="pp" id="pm" aria-hidden="true"></div></div><div><h2>여자 100명 중 미혼</h2><b id="nf"></b><div class="pp" id="pf" aria-hidden="true"></div></div></div>
+<label id="yr"><span>1990</span><input type="range" id="y" min="0" max="7" value="7" aria-label="연도"><span id="yo">2025</span></label>
+</div></div></header>
+
+<style>#nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}#nav>div{display:flex;gap:6px;padding:0 max(5vw,16px)}#nav a{flex:none;padding:11px 9px;font-size:15px;text-decoration:none;color:var(--mute)}#nav a:first-child{margin-left:-9px}#nav a:hover{color:var(--ink);text-decoration:underline}</style>
+<nav id="nav" aria-label="목차"><div class="scroll"><a href="#half">절반의 나이</a><a href="#map">연령별 미혼율</a><a href="#cohort">세대 비교</a><a href="#flow">혼인율</a><a href="#total">전체 비중</a><a href="#ratio">미혼 성비</a><a href="#mix">사별과 이혼</a><a href="#so">시사점</a><a href="#method">방법과 한계</a></div></nav>
+
+<section class="sec" id="half"><div class="in rail"><div><h2>또래 절반이 결혼하는 나이가 남자 37세, 여자 34세로 밀렸다</h2>
+<p>1990년에는 남자 28세, 여자 25세 무렵이면 또래의 절반이 결혼해 있었다. 35년 사이 둘 다 9년 가까이 늦어졌다.</p>
+<p>최근 5년에는 남자 1.7세, 여자 1.9세가 밀려 직전 5년(1.5세, 1.0세)보다 빨라졌다.</p>
+<p class="n">5세별 미혼율 사이를 직선으로 이어 추정한 값이다. 평균 초혼연령과는 다르다.</p></div>
+<div><h3 class="cap">미혼 비율이 50%가 되는 나이(세)</h3><svg id="s1" height="320" role="img" aria-label="미혼 비율이 50퍼센트가 되는 나이의 추이. 남자 28.3세에서 37.0세, 여자 25.1세에서 33.8세"></svg></div></div></section>
+
+<style>#ht{min-width:600px;border-collapse:separate;border-spacing:2px}#ht td,#ht th{border:0;padding:10px 6px;text-align:center}#ht tbody th{text-align:left;font-size:15px}#ht td{font-size:16px;font-weight:600;border-radius:3px}</style>
+<section class="sec soft" id="map"><div class="in"><h2>미혼은 20대에서 30대로, 이제 40대로 번졌다</h2>
+<p>1990년에 30대 후반 남자의 미혼율은 3.8%였다. 2025년에는 50~54세 남자도 18.4%가 미혼이다. 여자는 남자의 흐름을 약 10년 차이로 뒤따른다.</p>
+<div class="hd" style="margin-top:22px"><div class="seg" id="hs" role="group" aria-label="성별"></div><span class="n">미혼 비율, %</span></div>
+<div class="scroll" tabindex="0" role="region" aria-label="연령별 미혼율 표"><table id="ht"></table></div></div></section>
+
+<section class="sec" id="cohort"><div class="in rail"><div><h2>늦춘 결혼의 절반가량은 40대 후반까지 이뤄지지 않았다</h2>
+<p>1976~80년생 남자는 30대 초반에 50.2%가 미혼이었다. 이들이 40대 후반이 된 2025년에도 24.1%가 미혼이다. 여자는 29.1%에서 13.4%가 됐다.</p>
+<p>15년 앞선 1961~65년생 남자는 같은 40대 후반에 7.5%만 미혼이었다. 결혼을 미룬 것만으로는 설명되지 않는 차이다.</p>
+<details><summary>더 읽기</summary><p>30대 초반 미혼자가 다음 5년 안에 결혼한 비율은 최근 남자 28.0%, 여자 33.0%다. 5년 전 남자 32.2%, 여자 37.9%에서 함께 낮아졌다. 미혼 인구가 30대로 몰렸는데도 30대에 따라잡는 힘은 커지지 않았다.</p><p>40대 초반 미혼자는 다음 5년 동안 10% 안팎만 결혼했다. 같은 사람을 추적한 것이 아니라 같은 출생 집단을 5년마다 비교한 값이라, 사망과 이민, 표본오차가 섞여 있다.</p></details></div>
+<div><div class="hd"><h3>태어난 해별로 나이에 따른 미혼율(%)</h3><div class="seg" id="cs" role="group" aria-label="성별"></div></div><svg id="s2" height="390" role="img" aria-label="출생 집단별 미혼율 곡선"></svg></div></div></section>
+
+<section class="sec" id="flow"><div class="in rail"><div><h2>30대로 옮겨간 결혼도 2010년대 중반부터 줄었다</h2>
+<p>20대 후반 남자의 혼인율은 1990년 1천 명당 106.1건에서 2020년 25.2건으로 떨어졌다. 그 자리를 30대 초반이 메웠지만 2013년 64.2건을 정점으로 내려왔다.</p>
+<p>여자도 30대 초반이 2015년 51.8건에서 꺾였다. 결혼이 뒤로 밀리는 단계에서 전체가 줄어드는 단계로 넘어간 시점이다.</p>
+<p class="n">2020년은 코로나19의 영향이 섞여 있고, 그 이후 연도는 싣지 않았다.</p></div>
+<div><div class="hd"><h3>해당 연령 1천 명당 한 해 혼인 건수</h3><div class="seg" id="fs" role="group" aria-label="성별"></div></div><svg id="s3" height="340" role="img" aria-label="연령별 혼인율 추이 1990~2020년"></svg></div></div></section>
+
+<style>.st{display:flex;gap:2px;height:34px}.st span{display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:650;white-space:nowrap;overflow:hidden}.sr{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:12px;align-items:center;margin-bottom:6px;font-size:15px}.k0{background:var(--b);color:light-dark(#fff,#1a0b05)}.k1{background:light-dark(#cfe3e9,#234650)}.k2{background:var(--gray)}.k3{background:light-dark(#8d7c84,#96868d);color:light-dark(#fff,#181416)}.sq i{border-radius:2px!important}</style>
+<section class="sec soft" id="total"><div class="in rail"><div><h2>전체 미혼 비중은 <span style="white-space:nowrap">31%로</span> 그대로다. 착시다</h2>
+<p>15세 이상 인구 중 미혼은 2020년에도 2025년에도 31.1%다. 결혼 상황이 달라지지 않은 것처럼 보인다.</p>
+<p>실제로는 연령별 미혼율 상승이 비중을 약 3%p 끌어올렸고, 젊은 층이 줄고 고령층이 는 효과가 그만큼 끌어내렸다. 두 힘이 서로를 가렸다.</p></div>
+<div><div class="lg sq"><span><i class="k0"></i>미혼</span><span><i class="k1"></i>배우자 있음</span><span><i class="k2"></i>사별</span><span><i class="k3"></i>이혼</span><span>15세 이상, %</span></div><div id="tt"></div></div></div></section>
+
+<style>.row{display:grid;grid-template-columns:4.6em minmax(0,1fr) 3em;gap:12px;align-items:center;font-size:16px;padding:7px 0}.row b{text-align:right;font-variant-numeric:tabular-nums}.rb{position:relative;height:18px}.rb i{display:block;height:100%;background:var(--a);border-radius:0 3px 3px 0}.rb::after{content:"";position:absolute;top:-7px;bottom:-7px;left:var(--p);border-left:2px solid var(--ink)}</style>
+<section class="sec" id="ratio"><div class="in rail"><div><h2>30대 미혼은 여자 100명에 남자 152명이다</h2>
+<p>나이가 많을수록 미혼 남자가 상대적으로 많아진다. 50대 초반에는 두 배를 넘는다.</p>
+<p>30대 초반은 인구 자체가 남자 쪽이 약 20만 명 많다. 또래끼리 모두 짝을 이뤄도 남자가 남는 구조다.</p>
+<details><summary>더 읽기</summary><p>2020년 30대 미혼 성비는 161명이었다. 5년 새 낮아진 것은 여자의 미혼율이 더 빠르게 올랐기 때문이다.</p><p>40대 이상의 높은 성비에는 여자가 연상의 남자와 결혼하는 경향과 재혼도 영향을 준다. 이 자료로 각각의 크기를 나눌 수는 없다.</p></details></div>
+<div><h3 class="cap">미혼 여자 100명당 미혼 남자 수, 2025년</h3><div id="rr"></div><p class="n">세로선은 남녀가 같은 100명이다.</p></div></div></section>
+
+<style>#mix .sr{grid-template-columns:4.8em minmax(0,1fr);margin-bottom:3px}#mix .st{height:29px}</style>
+<section class="sec" id="mix"><div class="in rail"><div><h2>중년 이후는 이혼, 노년은 사별이 가른다</h2>
+<p>이혼한 상태인 사람은 2000년 1.9%에서 2025년 6.5%로 늘었다. 지금은 50대 후반과 60대 초반이 12%대로 가장 높다.</p>
+<p>55세를 경계로 방향이 갈린다. 2020년과 견주면 이혼 비중은 25~54세에서 모두 낮아졌고, 50대 후반과 60대 초반에서는 높아졌다. 결혼 자체가 줄어 젊은 층의 이혼도 줄어든 것으로 보인다.</p>
+<p>80대 초반 여자는 셋 중 둘이 사별한 상태다. 같은 나이 남자는 다섯 중 넷이 배우자가 있다.</p></div>
+<div><div class="hd"><div class="lg sq" style="margin:0"><span><i class="k0"></i>미혼</span><span><i class="k1"></i>배우자 있음</span><span><i class="k2"></i>사별</span><span><i class="k3"></i>이혼</span></div><div class="seg" id="ms" role="group" aria-label="성별"></div></div><div id="mm"></div><p class="n">2025년 100명 중 구성. 좁은 칸은 숫자를 적지 않았다.</p></div></div></section>
+
+<style>#so ol{margin:32px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 48px}#so h3{font-size:19px}#so li p{margin-top:8px;font-size:15px}@media(max-width:980px){#so ol{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){#so ol{grid-template-columns:minmax(0,1fr);gap:26px}}</style>
+<section class="sec soft" id="so"><div class="in"><h2>정책에 주는 시사점</h2><p>통계의 결론이 아니라 이 페이지의 해석이다. 정책 효과는 별도 평가로 확인해야 한다.</p>
+<ol>
+<li><h3>청년 지원의 나이 상한</h3><p>또래 절반이 결혼하는 나이가 남자는 37세다. 34세에서 끊기는 주거·결혼 지원은 결혼이 실제로 이뤄지는 나이를 놓친다.</p></li>
+<li><h3>의향은 있는데 이뤄지지 않는 30대</h3><p>30대 미혼의 64.5%는 결혼 계획이나 의향이 있다고 답했다. 의식을 바꾸는 사업보다 주거와 일자리 같은 여건을 먼저 살필 이유가 된다.</p></li>
+<li><h3>미혼으로 맞는 노후</h3><p>50세 무렵 남자의 21.2%, 여자의 11.2%가 미혼이다. 1990년에는 1%가 안 됐다. 배우자와 자녀를 전제로 한 돌봄과 소득 보장을 다시 볼 때다.</p></li>
+<li><h3>전체 비중 대신 연령별 지표</h3><p>전체 미혼 비중은 고령화에 가려 5년째 움직이지 않았다. 성과지표는 30대와 40대의 연령별 미혼율로 잡아야 변화를 읽는다.</p></li>
+<li><h3>남녀 불균형은 지역으로</h3><p>전국 성비는 지역 차이를 가린다. 청년 일자리 정책과 묶어 시군구별 미혼 성비를 함께 봐야 한다.</p></li>
+<li><h3>다음에 확인할 것</h3><p>소득, 고용형태, 주거와 혼인상태를 연결한 자료가 있으면 왜 늦어졌는지를 물을 수 있다. 이 자료는 얼마나 늦어졌는지만 보여준다.</p></li>
+</ol></div></section>
+
+<section class="sec" id="method"><div class="in rail"><div><h2>방법과 한계</h2></div><div>
+<p style="margin-top:0"><b>조사 방식이 한 번에 같지 않다.</b> 2020년과 2025년은 전국 가구의 20%를 뽑은 표본조사이고, 2000년은 전수조사다. 1~2%p의 작은 차이에는 큰 의미를 두지 않는 편이 안전하다.</p>
+<p><b>변화의 크기를 보여줄 뿐 원인을 증명하지 않는다.</b> ‘배우자 있음’에는 사실혼이 포함되고, 외국인은 모든 시점에서 빠진다.</p>
+<details><summary>자료를 이은 방법</summary><p>1990~2015년 미혼율은 한국여성정책연구원이 인구총조사로 작성한 표를 썼다. 2020년과 2025년은 공표된 인구수로 직접 계산했다. 2020년 연령별 합계는 공표된 전국 합계와 모두 일치했고, 2025년도 공표 비율과 맞았다. 2020년 여자 수치는 전체에서 남자를 뺀 값이다.</p><p>2025년은 국가데이터처가 7월에 낸 등록센서스 수치도 있다. 30대 미혼율이 54.7%로 표본조사(53.1%)보다 높은데, 앞 시점과 맞추기 위해 표본조사를 썼다.</p></details>
+<details><summary>계산한 지표</summary><p>절반의 나이는 각 연령대의 가운데 나이(30~34세는 32.5세)에 미혼율을 놓고 50%가 되는 지점을 직선으로 찾았다. 50세 무렵 미혼율은 45~49세와 50~54세의 평균이다.</p><p>전체 비중의 분해는 2020년과 2025년의 연령별 인구와 미혼율을 한 번씩 바꿔 넣고 순서에 따른 차이를 평균했다. 출생 집단은 조사 시점의 나이로 묶어 앞뒤로 1년쯤 겹칠 수 있다.</p></details>
+<p style="margin-top:26px">출처</p><ul class="n" style="padding-left:1.2em;margin-top:6px">
+<li>국가데이터처, <a href="https://mods.go.kr/boardDownload.es?bid=203&list_no=448072&seq=8">2025 인구주택총조사 표본조사 결과</a>(2026년 11월 24일)</li>
+<li>국가데이터처 KOSIS, <a href="https://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=DT_1PM2002">2020년 연령별·성별·혼인상태별 인구</a></li>
+<li>한국여성정책연구원, <a href="https://gsis.kwdi.re.kr/gsis/upload/file/202011329_8780100000.pdf">한국의 성인지 통계(2020)</a>, 표 1-2-7</li>
+<li>통계청, <a href="https://kiri.or.kr/PDF/%EC%A3%BC%EA%B0%84%EB%B3%B4%ED%97%98%EB%8F%99%ED%96%A5/20210329/trend20210329_7.pdf">2020년 혼인·이혼 통계</a>(연령별 혼인율)</li>
+<li>국가데이터처, <a href="https://www.mods.go.kr/boardDownload.es?bid=203&list_no=446219&seq=11">2025 인구주택총조사 등록센서스 결과</a>(2026년 7월 28일)</li></ul>
+</div></div></section>
+<div id="tip" role="status"></div>
+
+<script>{
+const D={"nm":{"m":[[99.9,99.8,99.7,99.8,99.7,99.8,100.0,100.0],[96.4,96.3,97.5,98.2,98.8,98.8,99.2,99.4],[57.3,64.4,71.0,81.8,85.4,90.0,92.2,94.6],[13.9,19.4,28.1,41.3,50.2,55.8,65.9,73.0],[3.8,6.6,10.6,18.4,26.7,33.0,37.8,47.5],[1.5,2.7,4.9,8.5,14.4,22.5,27.2,31.5],[0.8,1.3,2.4,4.5,7.5,13.9,20.5,24.1],[0.5,0.7,1.3,2.4,4.1,7.9,13.1,18.4],[0.3,0.4,0.8,1.3,2.3,4.7,7.6,11.9]],"f":[[99.5,99.2,99.3,99.6,99.6,99.8,99.9,100.0],[80.5,83.3,89.1,93.7,96.0,96.8,98.0,98.7],[22.1,29.6,40.1,59.1,69.3,77.3,82.0,88.4],[5.3,6.7,10.7,19.0,29.1,37.5,46.0,56.5],[2.4,3.3,4.3,7.6,12.6,19.2,23.3,30.8],[1.1,1.9,2.6,3.6,6.2,11.3,14.7,19.3],[0.6,1.0,1.7,2.4,3.3,6.4,9.8,13.4],[0.4,0.6,1.1,1.7,2.3,3.7,5.5,9.0],[0.3,0.4,0.7,1.1,1.7,2.8,3.3,5.2]]},"comp":{"20":[[100.0,0.0,0.0,0.0],[98.6,1.2,0.0,0.1],[87.4,12.0,0.1,0.6],[56.4,42.0,0.1,1.5],[30.7,65.8,0.3,3.2],[21.0,72.9,0.5,5.5],[15.2,74.8,1.1,8.9],[9.3,77.0,2.4,11.3],[5.5,78.6,4.4,11.6],[3.5,77.8,8.1,10.6],[2.4,75.3,13.7,8.7],[1.5,70.7,22.2,5.6],[1.1,60.8,34.7,3.4],[0.9,47.8,49.5,1.8],[1.5,28.2,69.3,1.0]],"25":[[100.0,0.0,0.0,0.0],[99.1,0.8,0.0,0.1],[91.6,7.9,0.0,0.4],[65.2,33.3,0.1,1.4],[39.5,57.3,0.2,3.0],[25.5,68.7,0.4,5.4],[18.8,72.4,0.9,7.9],[13.7,73.7,1.8,10.8],[8.5,75.3,3.5,12.6],[4.9,76.1,6.5,12.5],[3.1,74.2,11.4,11.3],[2.0,70.6,19.1,8.3],[1.2,63.2,30.2,5.4],[0.8,50.1,46.1,3.0],[0.8,28.6,69.1,1.4]],"25m":[[100.0,0.0,0.0,0.0],[99.4,0.5,0.0,0.1],[94.6,5.1,0.0,0.3],[73.0,26.0,0.1,0.9],[47.5,50.3,0.1,2.1],[31.5,64.2,0.2,4.1],[24.1,69.1,0.4,6.4],[18.4,71.6,0.8,9.2],[11.9,75.2,1.5,11.5],[6.8,78.6,2.6,12.0],[4.0,80.5,4.1,11.5],[2.0,82.2,6.4,9.3],[1.0,83.2,9.3,6.5],[0.6,80.5,15.0,3.8],[0.4,67.5,30.0,2.0]],"25f":[[100.0,0.0,0.0,0.0],[98.7,1.2,0.0,0.1],[88.4,11.0,0.0,0.6],[56.5,41.6,0.1,1.8],[30.8,64.9,0.3,3.9],[19.3,73.4,0.6,6.6],[13.4,75.8,1.3,9.5],[9.0,75.7,2.7,12.5],[5.2,75.5,5.5,13.8],[3.1,73.6,10.4,13.0],[2.4,68.2,18.3,11.1],[1.9,60.2,30.4,7.5],[1.3,46.9,47.3,4.5],[1.0,30.0,66.7,2.4],[1.0,11.8,86.0,1.2]]}};
+const FL=[[[106.1,109.3,109.3,98.7,94.9,93.9,99.2,87.9,82.5,77.3,70.7,66.3,62.7,60.3,56.8,54.5,56.7,56.8,51.8,48.0,49.6,50.5,48.2,47.1,42.7,41.2,36.8,33.5,31.3,27.8,25.2],[34.8,38.3,39.7,37.3,37.3,38.1,42.4,39.5,39.3,40.1,39.0,39.0,39.8,41.1,44.0,46.0,51.0,55.7,54.5,53.6,58.5,61.2,63.4,64.2,61.0,62.4,59.3,56.4,55.9,51.1,47.6],[8.4,8.8,9.4,9.3,9.3,10.3,11.8,10.6,11.1,11.6,11.2,11.7,11.7,12.6,14.0,15.7,17.4,19.2,19.7,19.5,21.7,22.6,23.4,24.0,24.1,25.1,24.3,23.6,23.8,22.9,20.5]],[[70.9,73.9,75.5,72.7,73.5,76.1,84.5,78.7,78.2,78.4,74.9,74.5,73.9,75.3,76.4,76.9,81.8,85.6,79.0,74.3,79.1,81.2,80.3,79.9,73.6,72.9,66.5,60.6,57.0,50.4,44.9],[11.7,12.6,13.3,12.5,12.6,13.7,15.8,14.8,15.7,16.8,17.4,18.5,19.5,21.4,23.8,26.3,29.7,33.6,35.4,37.0,42.0,46.4,50.0,51.7,50.3,51.8,50.1,48.4,49.2,46.9,44.0],[4.9,5.4,5.8,5.9,6.0,6.7,7.4,7.0,7.4,8.3,7.8,8.4,8.3,8.5,9.5,10.2,10.3,11.1,11.3,11.3,12.2,12.6,13.4,14.0,14.9,15.7,15.6,15.6,16.0,15.7,14.3]]];
+const Y=[1990,1995,2000,2005,2010,2015,2020,2025],A=['15~19','20~24','25~29','30~34','35~39','40~44','45~49','50~54','55~59','60~64','65~69','70~74','75~79','80~84','85세+'];
+const $=i=>document.getElementById(i),f1=v=>v.toFixed(1),tip=$('tip'),SX=['남자','여자'],K=['m','f'];
+const seg=(id,L,i0,fn)=>{let cur=i0;const e=$(id),p=()=>[...e.children].forEach((b,i)=>b.setAttribute('aria-pressed',i==cur));e.innerHTML=L.map((t,i)=>`<button type="button" data-i="${i}">${t}</button>`).join('');e.onclick=v=>{const b=v.target.closest('button');if(b){cur=+b.dataset.i;p();fn(cur)}};p();return()=>cur};
+const man='<svg viewBox="0 0 20 40"><circle cx="10" cy="7" r="5.5"/><path d="M2 21a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v8h-3.5v10h-9V29H2z"/></svg>';
+for(const i of['pm','pf'])$(i).innerHTML=Array(100).fill(man).join('');
+const HA=[2,3,4,5,6,7],ag=seg('ag',HA.map(i=>A[i]+'세'),1,()=>hero());
+function hero(){const a=HA[ag()],y=+$('y').value;K.forEach(k=>{const n=Math.round(D.nm[k][a][y]);$('n'+k).textContent=n+'명';[...$('p'+k).children].forEach((e,i)=>e.classList.toggle('on',i<n))});$('yo').textContent=Y[y];$('y').setAttribute('aria-valuetext',Y[y]+'년')}
+$('y').oninput=hero;hero();
+
+function line(id,xs,S,o={}){const el=$(id),W=el.clientWidth;if(!W)return;const H=+el.getAttribute('height'),L=36,R=o.r??92,T=o.t??18,B=28,mn=o.min??0,mx=o.max,st=o.step,
+ X=i=>L+(W-L-R)*i/(xs.length-1),V=q=>T+(H-T-B)*(1-(q-mn)/(mx-mn));let h='';
+ for(let q=mn;q<=mx+.01;q+=st)h+=`<line x1="${L}" x2="${W-R}" y1="${V(q)}" y2="${V(q)}" stroke="var(--line)"/><text x="${L-8}" y="${V(q)+4}" text-anchor="end">${q}</text>`;
+ const sk=Math.max(o.sk||1,Math.ceil(44/((W-L-R)/(xs.length-1))));xs.forEach((t,i)=>{if((o.fwd?i:xs.length-1-i)%sk==0)h+=`<text x="${X(i)}" y="${H-6}" text-anchor="middle">${t}</text>`});
+ S.forEach(s=>{const P=s.d.map((q,i)=>q==null?null:[X(i),V(q)]).filter(Boolean),e=P[P.length-1],l=s.d.filter(q=>q!=null).pop();h+=`<polyline fill="none" stroke="${s.c}" stroke-width="2.5" stroke-linejoin="round" points="${P.map(p=>p.join()).join(' ')}"/><circle cx="${e[0]}" cy="${e[1]}" r="4.5" fill="${s.c}" stroke="var(--bg)" stroke-width="2"/>`;
+  h+=o.up?`<text class="v" x="${e[0]+7}" y="${e[1]-9}">${s.n} ${f1(l)}</text>`:`<text class="v" x="${e[0]+10}" y="${e[1]+5+(s.dy||0)}">${s.n} ${f1(l)}</text>`;if(o.first)h+=`<text class="v" x="${P[0][0]}" y="${P[0][1]-11}">${f1(s.d[0])}</text>`});
+ h+=`<line class="cx" y1="${T}" y2="${H-B}" stroke="var(--mute)" visibility="hidden"/>`;el.innerHTML=h;const cx=el.querySelector('.cx');
+ el.onpointermove=e=>{const b=el.getBoundingClientRect(),i=Math.max(0,Math.min(xs.length-1,Math.round((e.clientX-b.left-L)/(W-L-R)*(xs.length-1))));cx.setAttribute('x1',X(i));cx.setAttribute('x2',X(i));cx.setAttribute('visibility','visible');
+ tip.innerHTML=`<b>${xs[i]}${o.xu||''}</b>`+S.filter(s=>s.d[i]!=null).map(s=>`<br>${s.n} ${f1(s.d[i])}${o.u||''}`).join('');tip.style.display='block';const w=tip.offsetWidth,q=tip.offsetHeight;tip.style.left=Math.max(6,Math.min(innerWidth-w-6,e.clientX+14))+'px';tip.style.top=Math.max(6,Math.min(innerHeight-q-6,e.clientY-q-10))+'px'};
+ el.onpointerleave=()=>{tip.style.display='none';cx.setAttribute('visibility','hidden')}}
+
+const half=(k,j)=>{const N=D.nm[k];for(let i=0;i<8;i++){const a=N[i][j],b=N[i+1][j];if(a>=50&&b<50)return 17.5+5*i+5*(a-50)/(a-b)}};
+const hs=seg('hs',SX,0,()=>heat());
+function heat(){const N=D.nm[K[hs()]];$('ht').innerHTML='<thead><tr><th scope="col">연령</th>'+Y.map(y=>`<th scope="col">${y}</th>`).join('')+'</tr></thead><tbody>'+[1,2,3,4,5,6,7,8].map(i=>`<tr><th scope="row">${A[i]}세</th>`+N[i].map(v=>`<td style="background:color-mix(in oklab,light-dark(#8e1f4c,#d8658f) ${Math.round(4+v*.96)}%,light-dark(#fff,#2a2226));color:${v>48?'light-dark(#fff,#1b0a12)':'var(--ink)'}">${f1(v)}</td>`).join('')+'</tr>').join('')+'</tbody>'}heat();{const w=$('ht').parentElement;w.scrollLeft=w.scrollWidth}
+const CO=[[1,'1961~65년생',34],[3,'1971~75년생',46],[4,'1976~80년생',58],[5,'1981~85년생',72],[6,'1986~90년생',86],[7,'1991~95년생',100]];
+const cs=seg('cs',SX,0,()=>coh()),fs=seg('fs',SX,0,()=>flow()),ms=seg('ms',['전체','남자','여자'],0,()=>mix());
+function coh(){const s=cs(),N=D.nm[K[s]],v=s?'var(--b)':'var(--a)',nar=innerWidth<600;line('s2',A.slice(1,9),CO.map(([j,n,p])=>({n:nar?n.slice(2,-2):n,c:`color-mix(in oklab,${v} ${p}%,var(--bg))`,d:[1,2,3,4,5,6,7,8].map(a=>{const t=j+a-3;return t>=0&&t<8?N[a][t]:null})})),{max:100,step:20,up:1,r:nar?50:96,xu:'세',u:'%',fwd:1})}
+function flow(){const F=FL[fs()],X=Array.from({length:31},(_,i)=>1990+i);line('s3',X,[['25~29세','var(--c2)',0],['30~34세','var(--c1)',0],['35~39세','var(--c3)',0]].map(([n,c],i)=>({n,c,d:F[i],dy:fs()?[-6,9,0][i]:[-5,0,9][i]})),{max:120,step:30,sk:5,r:104,u:'건'})}
+const st=(r)=>`<div class="st">${r.map((v,i)=>`<span class="k${i}" style="width:${v}%">${v>=(innerWidth<600?12:5)?f1(v):''}</span>`).join('')}</div>`;
+$('tt').innerHTML=[[2000,30.1,60.6,7.4,1.9],[2005,30.2,59.3,7.6,3.0],[2010,30.6,57.7,7.6,4.0],[2015,31.3,55.9,7.6,5.1],[2020,31.1,55.9,7.2,5.8],[2025,31.1,54.7,7.7,6.5]].map(r=>`<div class="sr"><b>${r[0]}</b>${st(r.slice(1))}</div>`).join('');
+$('rr').innerHTML=[['25~29세',117],['30~34세',145],['35~39세',167],['40~44세',171],['45~49세',184],['50~54세',208]].map(([n,v])=>`<div class="row"><span>${n}</span><div class="rb" style="--p:${100/2.3}%"><i style="width:${v/2.3}%"></i></div><b>${v}</b></div>`).join('');
+function mix(){const C=D.comp[['25','25m','25f'][ms()]];$('mm').innerHTML=A.map((a,i)=>i?`<div class="sr"><span>${a}${i<14?'세':''}</span>${st(C[i])}</div>`:'').join('')}mix();
+function draw(){line('s1',Y,[{n:'남자',c:'var(--a)',d:Y.map((_,j)=>half('m',j))},{n:'여자',c:'var(--b)',d:Y.map((_,j)=>half('f',j))}],{min:20,max:40,step:5,first:1,u:'세',r:84});coh();flow()}
+let pw=0;const ro=new ResizeObserver(()=>{if(innerWidth!=pw){pw=innerWidth;draw()}});ro.observe(document.body);draw();
+}</script></body></html>
